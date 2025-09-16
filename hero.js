@@ -1,14 +1,28 @@
-console.log("hello world");
+class Hero{
+    #health
 
-num1 = 10;
-num2 = 20;
+    constructor(name,health,attack){
+        this.name = name;
+        this.#health = health;
+        this.attack = attack;
+    }
 
-sum = num1 + num2;
-diff = num1 - num2;
-prod = num1 * num2;
-quo = num1 / num2;
+    getName() {
+        return this.name;
+    }
 
-console.log("The sum of" + num1 +" & " + num2 +" is " + sum);
-console.log("The diffence of " + num1 +" & " + num2 +"is" + diff);
-console.log("The product of" + num1 +"& " + num2 +" is" + prod);
-console.log("The quotient of" + num1 + "&" + num2 +"is " + quo);
+    getHealth(){
+        return this.#health;
+    }
+
+    showStats(){
+        console.log("Name: "+this.name);
+        console.log("Health: "+this.#health);
+        console.log("Attack: " + this.attack);
+    }
+}
+class Warrior extends Hero {
+    useAbility(){
+        console.log(`${this.name} used Power Strike`);
+    }
+}
