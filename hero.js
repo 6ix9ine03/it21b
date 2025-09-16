@@ -26,3 +26,20 @@ class Warrior extends Hero {
         console.log(`${this.name} used Power Strike`);
     }
 }
+
+class Mage extends Hero {
+    constructor(name,health,attack,mana){
+        super(name,health,attack);
+        this.mana = mana;
+    }
+
+    useAbility(){
+        console.log(`${this.name} casts Fireball`);
+    }
+
+    showStats(){
+        super.showStats();
+        console.log("Mana: "+ this.mana);
+    }
+
+}
